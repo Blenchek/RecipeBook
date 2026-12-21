@@ -1,0 +1,60 @@
+{
+  "Recipes": [
+    {
+      "Id": "7b76c676-3f80-40c1-9799-7e19180d0205",
+      "Name": "Grechcka",
+      "Instructions": "Voriti grechku",
+      "Servings": 1,
+      "Ingredients": [
+        {
+          "Name": "Grechka",
+          "Quantity": 75,
+          "Unit": "g"
+        },
+        {
+          "Name": "Voda",
+          "Quantity": 45,
+          "Unit": "Ml"
+        },
+        {
+          "Name": "Sol",
+          "Quantity": 3.5,
+          "Unit": "g"
+        }
+      ],
+      "CategoryId": "74d6caf4-6073-4693-99c9-17940bb2c038",
+      "IsFavorite": false
+    },
+    {
+      "Id": "faa6e6a6-6ac2-4cc8-9046-b2167e9aacec",
+      "Name": "Rise",
+      "Instructions": "Vorit rise 10 min",
+      "Servings": 1,
+      "Ingredients": [
+        {
+          "Name": "Rise",
+          "Quantity": 100,
+          "Unit": "g"
+        },
+        {
+          "Name": "Voda",
+          "Quantity": 75,
+          "Unit": "ml"
+        },
+        {
+          "Name": "Sol",
+          "Quantity": 2.5,
+          "Unit": "g"
+        }
+      ],
+      "CategoryId": "74d6caf4-6073-4693-99c9-17940bb2c038",
+      "IsFavorite": true
+    }
+  ],
+  "Categories": [
+    {
+      "Id": "74d6caf4-6073-4693-99c9-17940bb2c038",
+      "Name": "Every day"
+    }
+  ]
+}
