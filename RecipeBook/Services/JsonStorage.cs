@@ -24,22 +24,38 @@ public class JsonStorage
         string json = JsonSerializer.Serialize(data, options);
         await File.WriteAllTextAsync(filePath, json);
     }
+    // новая ветка
     public async Task<RecipeBookService> LoadAsync()
     {
+        // Если фала нет создаётся пустая книга
         if (!File.Exists(filePath))
         {
             return new RecipeBookService();
         }
+
+        // Здесь происходит чтение 
         string json = await File.ReadAllTextAsync(filePath);
+
+        // провека данных в файле
+        if (string.IsNullOrWhiteSpace(json))
+        {
+            return new RecipeBookService();
+        }
+
+        // преобразовывание json
         var data = JsonSerializer.Deserialize<StorageData>(
             json, options);
+
+        // проверка отсутствия данных
         if (data == null)
         {
-            throw new JsonException("Файл содержит пустые данные.");
+            return new RecipeBookService();
         }
+
+        // востановки книги рецептов 
         return new RecipeBookService(
-            data.Recipes,
-            data.Categories);
+            data.Recipes ?? new List<Recipe>(),
+            data.Categories ?? new List<Category>());
     }
     public class StorageData
     {
