@@ -40,12 +40,11 @@ public class RecipeBookService
 
         return true;
     }
+
     public IEnumerable<Recipe> SearchRecipesByName(string name)
     {
-        string search = name.Trim();
-
         return Recipes.Where(r =>
-            r.Name.Contains(search, StringComparison.OrdinalIgnoreCase));
+            r.Name.Contains(name, StringComparison.OrdinalIgnoreCase));
     }
 
     public bool DeleteRecipe(Guid id)
