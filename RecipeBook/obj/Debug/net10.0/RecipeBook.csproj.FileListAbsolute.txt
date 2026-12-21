@@ -12,3 +12,5 @@ C:\Users\Blenchek\source\repos\RecipeBook\RecipeBook\obj\Debug\net10.0\refint\Re
 C:\Users\Blenchek\source\repos\RecipeBook\RecipeBook\obj\Debug\net10.0\RecipeBook.pdb
 C:\Users\Blenchek\source\repos\RecipeBook\RecipeBook\obj\Debug\net10.0\RecipeBook.genruntimeconfig.cache
 C:\Users\Blenchek\source\repos\RecipeBook\RecipeBook\obj\Debug\net10.0\ref\RecipeBook.dll
+C:\Users\Blenchek\source\repos\RecipeBook\RecipeBook\obj\Debug\net10.0\RecipeBook.sourcelink.json
+C:\Users\Blenchek\source\repos\RecipeBook\RecipeBook\obj\Debug\net10.0\RecipeBook.csproj.Up2Date
